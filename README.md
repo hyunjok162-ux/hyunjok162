@@ -8,10 +8,10 @@
 
 ## 배포
 
-GitHub Pages, `main` 브랜치 루트(`/`)에서 제공합니다.
+GitHub Pages, `main` 브랜치 루트(`/`)에서 제공합니다. 저장소는 `hyunjok162-ux/hyunjok162`입니다.
 
 ```
-https://hyunjok162-ux.github.io/sapporo-trip/
+https://hyunjok162-ux.github.io/hyunjok162/
 ```
 
 공개 페이지이므로 예약번호·예약 확인 링크·가족 실명은 넣지 않습니다.
